@@ -3,11 +3,11 @@
 ### **Online Shopping System**
 
 **# Prepared by:**
-Shahriar Alam Tonmoy (1812501642)
-Chand Sultana Mery (1631500042)
-Anika Tabassum (1712204642)
-Sabiha hossain (1911017642)
-Md Rafsan jani (1711311642)
+###Shahriar Alam Tonmoy (1812501642)
+###Chand Sultana Mery (1631500042)
+###Anika Tabassum (1712204642)
+###Sabiha hossain (1911017642)
+###Md Rafsan jani (1711311642)
 
 
 North South University
@@ -27,11 +27,11 @@ Group - 10
 **1.4** Product Scope 
 **1.5** Risk Definition 
 **2 Overall Description 
-2.1 User Classes and Characteristics 
-2.2 User Needs 
-2.3 Operating Environment 
-2.4 Constraints 
-2.5 Assumptions 
+**2.1** User Classes and Characteristics 
+**2.2 **User Needs 
+**2.3** Operating Environment 
+**2.4** Constraints 
+**2.5** Assumptions 
 **3** Functional Requirements 
 **3.1* Use Case Diagrams 
 **3.2** Extended Use Case
@@ -52,17 +52,23 @@ A Glossary 12
 -
 
 Revision History
-Revision Date       Author(s)                Description
+
+**Revision Date**      ** Author(s) **              ** Description**
 1.0 12.03.2021 -  Shahriar Alam Tonmoy    Chapter 1 - Introduction, Chapter 4 - Non Functional Requirement
+
 2.0 13.03.2021 - Chand Sultana Mery       Chapter 2 - Overall Description
-3.0 13.03.2021 - Sabiha Hossain           Chapter 3 - User Diagram, functional requirment (extended use case)
+
+3.0 13.03.2021 - Sabiha Hossain           Chapter 3 - User Diagram, functional requirement (extended use case)
+
 4.0 13.03.2021 - Anika Tabassum           Chapter 3 - Functional Requirement (System Feature of Online shopping)
+
 5.0 13.03.2021 - Rafsan Jani              Chapter 3 - Functional Requirement (External Interface)2
 
 **# Chapter 1**
-**# Introduction**
 
-**## 1.1 Purpose**
+**Introduction**
+
+**1.1 Purpose**
 The purpose of this document is to act as an medium between popular clothing brand companies in Bangladesh
 and the stakeholder. This Online Shopping System will provide full opportunity to the stakeholders to shop,
 add product or maintain online easily and safely. Its aim is to discuss the motive and features of the app,
@@ -70,16 +76,16 @@ the UI of the app, the functions of the app, the conditions under which it must 
 adapt to any changes. This document is intended for both the stakeholders and the developers of the app and
 will be appealed to the respective Faculty for its approval.
 
-## **1.2 Intended Audience**
+**1.2 Intended Audience**
 This document is intended for both the stakeholders and the developers of this app. The stakeholders are the
 person who will participate in this app like Customer, Admin, Shop Manager, System, Shipping Clerk and
 Bank.
 
-**## 1.3 Intended Use**
+**1.3 Intended Use**
 The developer and stakeholder are use it. This system provides an easy solution for customers to buy the
 product without going to the shop and also to shop owner to sale the product.
 
-**## 1.4 Product Scope**
+**1.4 Product Scope**
 This app will act as a portal for customer to buy cloth or other straps from Aarong, Illiyeen, Yellow, Sailor etc
 those brand. This app will be designed to be incredibly user-friendly and flexible because it will provide a large
 number items to choose from quite easily and search those item directly what he/she want. It will provide the
@@ -89,15 +95,15 @@ product is shipped can track easily. In addition, if the customer has a problem 
 talk to the shop manager directly on the phone/text or can also cancel this product. He/she will also be able
 to keep track of how much money he/she spent per month. Chapter 1: Introduction 3
 
-**## 1.5 Risk Definition**
+**1.5 Risk Definition**
 Developer must work on sudden device failing and crush. To avoid the risk clients are heavily requested not to
 upload sensitive information such as credit card details, personal information, or any forms of IDs etc which
 are not required.4
 
 
-**### Chapter 2**
-**### Overall Description**
-**## 2.1 User Classes and Characteristics**
+**Chapter 2**
+**Overall Description**
+**2.1 User Classes and Characteristics**
 
 There are three type of users for the proposed system.
 **1.** Administrators: Administrator can create the categories of products ,adds or removes products, sets the
@@ -107,26 +113,26 @@ number of orders, income ,daily sell ,stock products etc.
 seen in the website to the customers.
 **3.** Customers: They can search the product easily and they will see the products price quality, pictures and
 buying the products in the website.
-## **2.2 User Needs**
+**2.2 User Needs**
 User want to buy product at lower prices and want security for their buying product. They always want the
 original picture of the product so that they are not deceived.
-2.3 Operating Environment
+**2.3 Operating Environment**
 Operating system is following software components and applications. User browse it like chrome ,Internet explorer ,Mozilla Firefox etc
-2.4 Constraints
+**2.4 Constraints**
 The system is working only single server and it will be English only.
-2.5 Assumptions
+**2.5 Assumptions**
 Each product has require back-end database server SQL for storing the username and password for different
 types of user of the system. User must be trained for basic computer and must have the basic knowledge of
-English.5
-Chapter 3
-Functional Requirements
-3.1 Use Case Diagrams
+English.
+**Chapter 3**
+**Functional Requirements**
+**3.1 Use Case Diagrams**
 ![](https://github.com/tonmoy33/CSE327-Group10/blob/main/srs.jpg)
 
 
-**### # 3.2. Use Case Diagram:**
+**3.2. Use Case Diagram:**
 
-**##3.2) 1. Extended Use Case (User Log in to the System)**
+**3.2) 1. Extended Use Case (User Log in to the System)**
 
 **Use case Name: **User Log in to the System
 **Actor: **Customer(Primary Actor), Admin
@@ -145,7 +151,7 @@ Functional Requirements
                    2.	Unsuccessful- log in failed
 
 
-## **3.2)2. Extended Use Case (Create New User Account)**
+**3.2)2. Extended Use Case (Create New User Account)**
 **Use case Name:** Create New User Account
 **Actor:** Customer(Primary Actor), Admin
 **Description:**
@@ -162,7 +168,7 @@ Functional Requirements
 2.	Unsuccessful- create new account failed
 
                        
-**## 3.2)3. Extended Use Case (Subscribe the Application)**
+**3.2)3. Extended Use Case (Subscribe the Application)**
 **Use case Name: **Subscribe the Application
 **Actor:** Customer(Primary Actor), Admin
 **Description:**
@@ -183,119 +189,119 @@ Functional Requirements
 
 
 
-**## 3.2)4. Extended Use Case (Search Product)**
-Use case Name: Search Product
-Actor: Customer(Primary Actor)
-Description:
+**3.2)4. Extended Use Case (Search Product)**
+**Use case Name:** Search Product
+**Actor:** Customer(Primary Actor)
+**Description:**
                       1.input product name and preferences
                       2. check the product name and preferences(match or not)
                       3. show the matched product
-Exception:
+**Exception:**
                   1.Required page not found
                   2.No database connection
-Pre Condition: 
+**Pre Condition: **
 1.	Have a account
 2.	Log in
-Post Condition:
+**Post Condition:**
 1.	Successful – product found successfully
 2.	Unsuccessful- product not found
 
 
-3.2)5. Extended Use Case (Place Order)
-Use case Name: Place Order
-Actor: Customer(Primary Actor), Shop-Manager(Secondary Actor)
-Description:
+**3.2)5. Extended Use Case (Place Order)**
+**Use case Name:** Place Order
+**Actor:** Customer(Primary Actor), Shop-Manager(Secondary Actor)
+**Description:**
 1.	Customer select the product
 2.	Customer input shipping address, phone number, quantity
 3.	Customer make payment
 4.	Customer get confirmation email
 5.	Shop manager get order placed email
-Exception:
+**Exception:**
                   1.	Required page not found
                   2.	No database connection
-Pre Condition:
+**Pre Condition:**
 1.	Customer must view the products
-Post Condition:
+**Post Condition:**
 1.	Successful – order place successfully
 2.	Unsuccessful- order place failed
 
 
-3.2)6. Extended Use Case (Cancel Order)
-Use case Name: Cancel Order
-Actor: Customer(Primary Actor), Shop-Manager(Secondary Actor)
-Description:
+**3.2)6. Extended Use Case (Cancel Order)**
+**Use case Name:** Cancel Order
+**Actor:** Customer(Primary Actor), Shop-Manager(Secondary Actor)
+**Description:**
                      1.Customer input password, product details 
                       2. Remove the product from the database
                       3. Send confirmation mail to customer and shop- manager.
-Exception:
+**Exception:**
                     1.	Required page not found
                      2.	No database connection
-Pre Condition:
+**Pre Condition:**
 1.	URL of “ place order ” hyperlink page
-Post Condition:
+**Post Condition:**
 1.	Successful – order cancel successfully
 2.	Unsuccessful- order cancellation failed
 
 
-3.2)7. Extended Use Case (Call Shop-Manager)
-Use case Name: Call Shop-Manager
-Actor: Customer(Primary Actor), Shop-Manager(Secondary Actor)
-Description: 
+**3.2)7. Extended Use Case (Call Shop-Manager)**
+**Use case Name: **Call Shop-Manager
+**Actor:** Customer(Primary Actor), Shop-Manager(Secondary Actor)
+**Description: **
 1.	Make call
 2.	Connect call
-Exception:
+**Exception:**
                    1.	Required page not found
-Pre Condition : 
+**Pre Condition : **
 1.	select product
-Post Condition:
+**Post Condition:**
 1.	Successful -make call successfully
 2.	Unsuccessful-  failed to make call
 
 
-3.2)8. Extended Use Case (Text Shop-Manager)
-Use case Name: Text Shop-Manager
-Actor: Customer(Primary Actor), Shop-Manager(Secondary Actor)
-Description:
+**3.2)8. Extended Use Case (Text Shop-Manager)**
+**Use case Name:** Text Shop-Manager
+**Actor:** Customer(Primary Actor), Shop-Manager(Secondary Actor)
+**Description:**
 1.	Input text
 2.	Send text
-Exception:
+**Exception:**
                   1. Required page not found
                   2.No database connection
-Pre Condition:
+**Pre Condition:**
 1.	Have a user account
-Post Condition:
+**Post Condition:**
                             1.Successful – send text successfully
-                             2. Unsuccessful-  failed to text
+                            2. Unsuccessful-  failed to text
 
-3.2)9. Extended Use Case (Budget Product Suggestion)
-Use case Name: Budget Product Suggestion
-Actor: Customer(Primary Actor)
-Description:
+**3.2)9. Extended Use Case (Budget Product Suggestion)**
+**Use case Name: **Budget Product Suggestion
+**Actor:** Customer(Primary Actor)
+**Description:**
 1.	Input the price
 2.	Check to match with the price
 3.	Show the product
-Exception:
-1.	Required page not found
-                     2.No database connection
-Pre Condition:
-                        1.	URL of “ place order ” hyperlink page
-Post Condition:
-                           1.Successful – show products successfully
-                            2.	Unsuccessful- failed to show products
-3.2)10. Extended Use Case (User’s total spent money per month)
-Use case Name: User’s total spent money per month
+**Exception:**
+          1. Required page not found
+          2.No database connection
+**Pre Condition:**
+                        1. URL of “ place order ” hyperlink page
+**Post Condition:**
+                           1. Successful – show products successfully
+                           2.	Unsuccessful- failed to show products
+**3.2)10. Extended Use Case (User’s total spent money per month)**
+**Use case Name: **User’s total spent money per month
 Actor: Customer(Primary Actor)
-Description:
+**Description:**
 1.	Store all payment records
 2.	Input month 
 3.	Check to match the month
 4.	Show the total amount spent that month with details
-Exception:
+**Exception:**
 1.	Required page not found
 2.	No database connection
-Pre Condition:
+**Pre Condition:**
 1.	Place order and buy product
-Post Condition:
+**Post Condition:**
                             1.	Successful – total amount calculated successfully.
                              2. Unsuccessful- total amount calculation failed.
 
@@ -312,7 +318,7 @@ Post Condition:
 **Post Condition:**
 1.	Successful - log out successfully
 2.	Unsuccessful- log out failed
-3.3 System Feature of Online shopping
+**## 3.3 System Feature of Online shopping**
 – Registration: A new user will have to register in the system by providing essential details in order
 to view the products in the system. The admin must accept a new user by unblocking him. System
 must be able to verify and validate information. The system must encrypt the password of the
