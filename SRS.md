@@ -25,7 +25,7 @@ CSE327
 Software Engineering
 Group - 10
 15 March 2021
-
+[View in Overleaf](https://www.overleaf.com/read/ywygpqzxtjbg)
 
 
 ### Contents
@@ -547,7 +547,7 @@ Actor: Customer(Primary Actor)
 
 
 
-[Overleaf](https://www.overleaf.com/read/ywygpqzxtjbg)**## 3.3 System Feature of Online shopping**
+**## 3.3 System Feature of Online shopping**
 
 
 – Registration: A new user will have to register in the system by providing essential details in order
