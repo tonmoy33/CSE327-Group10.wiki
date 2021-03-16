@@ -1,7 +1,7 @@
 **## Meeting Minutes-1**
 
 
-**Date/Location:** 14-Aug-2021 in Slack
+**Date/Location:** 14-March-2021 in Slack
 
 
 **Attendees**:   Sabiha Hossain(SH), Anika Tabassum(AT), Chand Sultana Mery(CS), Md Rafsan Jani(RJ), Shahriar Alam Tonmoy (ST)
