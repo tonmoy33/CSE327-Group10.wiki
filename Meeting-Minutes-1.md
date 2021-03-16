@@ -1,10 +1,10 @@
 **## Meeting Minutes-1**
 
 
-**Date/Location:** 14-Aug-2021, Google Meet
+**Date/Location:** 14-Aug-2021 in Slack
 
 
-**Attendees: **   Sabiha Hossain(SH), Anika Tabassum(AT), Chand Sultana Mery(CS), Md Rafsan Jani(RJ), Shahriar Alam Tonmoy (ST)
+**Attendees**:   Sabiha Hossain(SH), Anika Tabassum(AT), Chand Sultana Mery(CS), Md Rafsan Jani(RJ), Shahriar Alam Tonmoy (ST)
 
 
 **Start Time:** 8.30pm
