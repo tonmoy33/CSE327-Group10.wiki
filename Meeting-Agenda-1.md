@@ -1,7 +1,7 @@
 **Meeting Agenda-1**
 
 
-**Date/Location: 14-Aug-2021, in Slack**
+**Date/Location: 14-March-2021, in Slack**
 
 
 **Information Updates/Reminders**
