@@ -4,7 +4,7 @@
 **Date/Location:** 14-Aug-2021, Google Meet
 
 
-**Attendees: **Sabiha Hossain(SH), Anika Tabassum(AT), Chand Sultana Mery(CS), Md Rafsan Jani(RJ), Shahriar Alam Tonmoy (ST)
+**Attendees: **   Sabiha Hossain(SH), Anika Tabassum(AT), Chand Sultana Mery(CS), Md Rafsan Jani(RJ), Shahriar Alam Tonmoy (ST)
 
 
 **Start Time:** 8.30pm
@@ -36,6 +36,10 @@
 
 
 **Action	                Allocated team member(s)	deadline**
+
+
 Research Coding Standards   -	CS,RJ,ST - 15/03/2021
+
+
 Documentation Tool	- SH, AT	-15/03/2021
 
