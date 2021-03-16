@@ -34,11 +34,6 @@ project.(sample format is uploaded in slack and GitHub Wiki)
  Learn how to use documentation tool and coding standard .
 
 
-## Action 
-## Allocated team   
-## member(s)      
-## deadline
+Action - Allocated team   member(s) -deadline
 
-documentation tool and coding 
-standard ST,CS, AT, ST,RJ 
-16/03/2021
+documentation tool and coding standard - ST,CS, AT, ST,RJ - 16/03/2021
