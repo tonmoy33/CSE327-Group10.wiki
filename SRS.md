@@ -97,11 +97,11 @@ Revision History
 
 2.0 13.03.2021 - Chand Sultana Mery       Chapter 2 - Overall Description
 
-3.0 13.03.2021 - Sabiha Hossain           Chapter 3 - User Diagram, functional requirement (extended use case)
+3.0 13.03.2021 - Sabiha Hossain           Chapter 3 - User Diagram, Functional requirement (extended use case)
 
 4.0 13.03.2021 - Anika Tabassum           Chapter 3 - Functional Requirement (System Feature of Online shopping)
 
-5.0 13.03.2021 - Rafsan Jani              Chapter 3 - Functional Requirement (External Interface)2
+5.0 13.03.2021 - Rafsan Jani              Chapter 3 - Functional Requirement (External Interface)
 
 
 **# Chapter 1**
@@ -141,14 +141,14 @@ full specification, image and price of the product. Alongside, this app will pro
 will benefit the user to buy the best product in the lowest rate and if a customer select a product, how this
 product is shipped can track easily. In addition, if the customer has a problem with a product, he/she can
 talk to the shop manager directly on the phone/text or can also cancel this product. He/she will also be able
-to keep track of how much money he/she spent per month. Chapter 1: Introduction 3
+to keep track of how much money he/she spent per month. 
 
 
 **1.5 Risk Definition**
 
 Developer must work on sudden device failing and crush. To avoid the risk clients are heavily requested not to
 upload sensitive information such as credit card details, personal information, or any forms of IDs etc which
-are not required.4
+are not required.
 
 
 
@@ -201,7 +201,7 @@ English.
 
 
 
-**3.2. Use Case Diagram:**
+**3.2. Extended Use Case:**
 
 
 **3.2) 1. Extended Use Case (User Log in to the System)**
@@ -212,231 +212,166 @@ English.
 
 **Description:**
 
-1.	Input user ID and password
+   1.	Input user ID and password
 
-2.	Check User ID and password 
+   2.	Check User ID and password 
 
-3.	Save ID and password
+   3.	Save ID and password
 
-4.	Remember password
+   4.	Remember password
 
 **Exception:**
 
-                   1.	Required page not found
+   1.	Required page not found
 
-                   2.	No database connection
+   2.	No database connection
 
 **Pre Condition :**
 
-                   1.	Have a  user account
+   1.	Have a  user account
 
 **Post Condition:**
 
-                   1.	Successful - log in successfully
+   1.	Successful - log in successfully
 
-                   2.	Unsuccessful- log in failed
+   2.	Unsuccessful- log in failed
 
 
 
 
 **3.2)2. Extended Use Case (Create New User Account)**
 
-
 **Use case Name:** Create New User Account
-
-
 
 **Actor:** Customer(Primary Actor), Admin
 
-
 **Description:**
 
+   1.	Input user ID, password, confirm password, name, address, date of birth
 
+   2.	Check User ID(unique or not)
 
-1.	Input user ID, password, confirm password, name, address, date of birth
-
-2.	Check User ID(unique or not)
-
-3.	Store new User account into database
+   3.	Store new User account into database
 
 
 **Exception:**
                  
- 1.	Required page not found
+   1.	Required page not found
                  
- 2.	No database connection
+   2.	No database connection
 
 
 **Pre Condition:**
                        
-
- 1. age must be above 12
-
+   1.   Age must be above 12
 
 **Post Condition:**
 
+   1.   Successful – create new account successfully
 
-1.	Successful – create new account successfully
-
-
-2.	Unsuccessful- create new account failed
-
-
-
+   2.   Unsuccessful- create new account failed
                        
 **3.2)3. Extended Use Case (Subscribe the Application)**
 
-
 **Use case Name: **Subscribe the Application
 
-
 **Actor:** Customer(Primary Actor), Admin
-
 
 **Description:**
 
 
-1.	Customer input user id, password.
+   1.	Customer input user id, password.
 
+   2.	Customer See the three subscription plan in details
 
-2.	Customer See the three subscription plan in details
+   3.	Customer choose subscription plan
 
+   4.	Customer pay for the subscription
 
+   5.	Store new premium member into database
 
-3.	Customer choose subscription plan
-
-
-4.	Customer pay for the subscription
-
-
-5.	Store new premium member into database
-
-
-
-6.	Customer get confirmation email
-
+   6.	Customer get confirmation email
 
 **Exception:**
 
+   1.	Required page not found
 
-1.	Required page not found
-
-
-2.	No database connection
-
+   2.	No database connection
 
 **Pre Condition: **
 
-
-1.	Have a user account
-
-
+   1.	Have a user account
 
 **Post Condition:**
 
+   1.	Successful - subscription successful
 
-
-1.	Successful - subscription successful
-
-
-
-2.	Unsuccessful- subscription failed
-
-
-
-
-
-
+   2.	Unsuccessful- subscription failed
 
 **3.2)4. Extended Use Case (Search Product)**
 
 **Use case Name:** Search Product
 
-
 **Actor:** Customer(Primary Actor)
 
-
 **Description:**
-                      1.input product name and preferences
 
+   1.   Input product name and preferences
 
+   2.   Check the product name and preferences(match or not)
 
-                      2. check the product name and preferences(match or not)
-
-
-                      3. show the matched product
-
+   3.   Show the matched product
 
 **Exception:**
-                  1.Required page not found
+   1.   Required page not found
 
-
-                  2.No database connection
-
+   2.   No database connection
 
 **Pre Condition: **
 
+   1.	Have a account
 
-
-1.	Have a account
-
-
-2.	Log in
-
-
+   2.	Log in
 
 **Post Condition:**
 
+   1.	Successful – product found successfully
 
-1.	Successful – product found successfully
-
-
-
-2.	Unsuccessful- product not found
-
-
-
+   2.	Unsuccessful- product not found
 
 **3.2)5. Extended Use Case (Place Order)**
 
-
 **Use case Name:** Place Order
-
 
 **Actor:** Customer(Primary Actor), Shop-Manager(Secondary Actor)
 
-
 **Description:**
 
+   1.	Customer select the product
 
-1.	Customer select the product
+   2.	Customer input shipping address, phone number, quantity
 
+   3.	Customer make payment
 
-2.	Customer input shipping address, phone number, quantity
+   4.	Customer get confirmation email
 
-3.	Customer make payment
-
-4.	Customer get confirmation email
-
-5.	Shop manager get order placed email
+   5.	Shop manager get order placed email
 
 **Exception:**
 
-                  1.	Required page not found
+   1.	Required page not found
 
-                  2.	No database connection
+   2.	No database connection
 
 **Pre Condition:**
 
-1.	Customer must view the products
+   1.	Customer must view the products
 
 **Post Condition:**
 
-1.	Successful – order place successfully
+   1.	Successful – order place successfully
 
-2.	Unsuccessful- order place failed
-
-
+   2.	Unsuccessful- order place failed
 
 **3.2)6. Extended Use Case (Cancel Order)**
 
@@ -446,29 +381,27 @@ English.
 
 **Description:**
 
-                     1.Customer input password, product details 
+   1.   Customer input password, product details 
 
-                      2. Remove the product from the database
+   2.   Remove the product from the database
 
-                      3. Send confirmation mail to customer and shop- manager.
+   3.   Send confirmation mail to customer and shop- manager.
 
 **Exception:**
 
-                    1.	Required page not found
+   1.	Required page not found
 
-                     2.	No database connection
+   2.	No database connection
 
 **Pre Condition:**
 
-1.	URL of “ place order ” hyperlink page
+   1.	URL of “ place order ” hyperlink page
 
 **Post Condition:**
 
-1.	Successful – order cancel successfully
+   1.	Successful – order cancel successfully
 
-2.	Unsuccessful- order cancellation failed
-
-
+   2.	Unsuccessful- order cancellation failed
 
 **3.2)7. Extended Use Case (Call Shop-Manager)**
 
@@ -478,25 +411,23 @@ English.
 
 **Description: **
 
-1.	Make call
+   1.	Make call
 
-2.	Connect call
+   2.	Connect call
 
 **Exception:**
 
-                   1.	Required page not found
+   1.	Required page not found
 
 **Pre Condition : **
 
-1.	select product
+   1.	select product
 
 **Post Condition:**
 
-1.	Successful -make call successfully
+   1.	Successful -make call successfully
 
-2.	Unsuccessful-  failed to make call
-
-
+   2.	Unsuccessful-  failed to make call
 
 **3.2)8. Extended Use Case (Text Shop-Manager)**
 
@@ -506,27 +437,25 @@ English.
 
 **Description:**
 
-1.	Input text
+   1.	Input text
 
-2.	Send text
+   2.	Send text
 
 **Exception:**
 
-                  1. Required page not found
+   1.   Required page not found
 
-                  2.No database connection
+   2.   No database connection
 
 **Pre Condition:**
 
-1.	Have a user account
-
+   1.	Have a user account
 
 **Post Condition:**
 
-                            1.Successful – send text successfully
+   1.   Successful – send text successfully
 
-                            2. Unsuccessful-  failed to text
-
+   2.   Unsuccessful-  failed to text
 
 **3.2)9. Extended Use Case (Budget Product Suggestion)**
 
@@ -536,27 +465,27 @@ English.
 
 **Description:**
 
-1.	Input the price
+   1.	Input the price
 
-2.	Check to match with the price
+   2.	Check to match with the price
 
-3.	Show the product
+   3.	Show the product
 
 **Exception:**
 
-          1. Required page not found
+   1.   Required page not found
 
-          2.No database connection
+   2.   No database connection
 
 **Pre Condition:**
 
-                        1. URL of “ place order ” hyperlink page
+   1.   URL of “ place order ” hyperlink page
 
 **Post Condition:**
 
-                           1. Successful – show products successfully
+   1.   Successful – show products successfully
 
-                           2.	Unsuccessful- failed to show products
+   2.	Unsuccessful- failed to show products
 
 **3.2)10. Extended Use Case (User’s total spent money per month)**
 
@@ -566,30 +495,29 @@ Actor: Customer(Primary Actor)
 
 **Description:**
 
-1.	Store all payment records
+   1.	Store all payment records
 
-2.	Input month 
+   2.	Input month 
 
-3.	Check to match the month
+   3.	Check to match the month
 
-4.	Show the total amount spent that month with details
+   4.	Show the total amount spent that month with details
 
 **Exception:**
 
-1.	Required page not found
+   1.	Required page not found
 
-2.	No database connection
+   2.	No database connection
 
 **Pre Condition:**
 
-1.	Place order and buy product
+   1.	Place order and buy product
 
 **Post Condition:**
 
-                            1.	Successful – total amount calculated successfully.
+   1.	Successful – total amount calculated successfully.
 
-                             2. Unsuccessful- total amount calculation failed.
-
+   2.   Unsuccessful- total amount calculation failed.
 
 **3.2)11. Extended Use Case (User Log Out from the System)**
 
@@ -599,32 +527,27 @@ Actor: Customer(Primary Actor)
 
 **Description:**
 
-1.	Customer click log out
+   1.	Customer click log out
 
-2.	System logs out the user and redirect back to the homepage
+   2.	System logs out the user and redirect back to the homepage
 
 **Exception:**
 
-
-1.	Required page not found
-
+   1.	Required page not found
 
 **Pre Condition:**
 
-
-1.	Log in
-
+   1.	Log in
 
 **Post Condition:**
 
+   1.	Successful - log out successfully
 
-1.	Successful - log out successfully
-
-2.	Unsuccessful- log out failed
-
+   2.	Unsuccessful- log out failed
 
 
-**## 3.3 System Feature of Online shopping**
+
+[Overleaf](https://www.overleaf.com/read/ywygpqzxtjbg)**## 3.3 System Feature of Online shopping**
 
 
 – Registration: A new user will have to register in the system by providing essential details in order
