@@ -74,7 +74,7 @@ We use Camel Case. Method name start with lower case and it has to be Verb.
 
 ### Example:
 
-![Image1](https://drive.google.com/file/d/1lcepUlXeaFwp8A9BVxCgufHWY8O0Q79l/view?usp=sharing)
+![](https://github.com/tonmoy33/CSE327-Group10/blob/main/example.PNG)
 
 ### Exception Handling: 
 
@@ -95,7 +95,7 @@ While using any an android application sometimes our application crash. That cra
 
 ### Example: 
 
-![Image2](https://drive.google.com/file/d/1qutZ3MWrfyKTuTXDqjHK24B0znKGqB9C/view?usp=sharing)
+![](https://github.com/tonmoy33/CSE327-Group10/blob/main/Exceptiion.PNG)
 
 ### Indentation: 
 
