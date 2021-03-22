@@ -36,7 +36,7 @@ Group - 10
 
 **1.1** Purpose
 
-**1.2 **Intended Audience
+**1.2** Intended Audience
 
 **1.3** Intended Use 
 
@@ -48,7 +48,7 @@ Group - 10
  
 **2.1** User Classes and Characteristics 
 
-**2.2 **User Needs 
+**2.2** User Needs 
 
 **2.3** Operating Environment 
 
@@ -58,9 +58,9 @@ Group - 10
 
 **3** Functional Requirements 
 
-**3.1* Use Case Diagrams 
+**3.1** Use Case Diagrams 
 
-**3.2** Extended Use Case
+**3.2** Expanded Use Case
 
 **3.3** System Feature of Online shopping
 
@@ -72,17 +72,17 @@ Group - 10
 
 **3.7** Communication interface 
 
-****4 **Non Functional Requirements
+**4** Non Functional Requirements
  
 **4.1** Performance Requirements 
 
-**4.2 **Safety Requirements 
+**4.2** Safety Requirements 
 
 **4.3** Security Requirements 
 
 **4.4** App Quality Attributes 
 
-**4.5 **Business Rules 
+**4.5** Business Rules 
 
 
 Appendices 11
@@ -198,14 +198,14 @@ English.
 **3.1 Use Case Diagrams**
 
 
-![](https://github.com/tonmoy33/CSE327-Group10/blob/main/srs.jpg)
+![](https://github.com/tonmoy33/CSE327-Group10/blob/main/162358055_1333721493666295_187219344064529096_n.jpg)
 
 
 
-**3.2. Extended Use Case:**
+**3.2. Expanded Use Case:**
 
 
-**3.2) 1. Extended Use Case (User Log in to the System)**
+**3.2) 1. Expanded Use Case (User Log in to the System)**
 
 **Use case Name:    **User Log in to the System
 
@@ -240,7 +240,7 @@ English.
 
 
 
-**3.2)2. Extended Use Case (Create New User Account)**
+**3.2)2. Expanded Use Case (Create New User Account)**
 
 **Use case Name:** Create New User Account
 
@@ -272,7 +272,7 @@ English.
 
    2.   Unsuccessful- create new account failed
                        
-**3.2)3. Extended Use Case (Subscribe the Application)**
+**3.2)3. Expanded Use Case (Subscribe the Application)**
 
 **Use case Name: **Subscribe the Application
 
@@ -309,7 +309,7 @@ English.
 
    2.	Unsuccessful- subscription failed
 
-**3.2)4. Extended Use Case (Search Product)**
+**3.2)4. Expanded Use Case (Search Product)**
 
 **Use case Name:** Search Product
 
@@ -340,7 +340,7 @@ English.
 
    2.	Unsuccessful- product not found
 
-**3.2)5. Extended Use Case (Place Order)**
+**3.2)5. Expanded Use Case (Place Order)**
 
 **Use case Name:** Place Order
 
@@ -374,7 +374,7 @@ English.
 
    2.	Unsuccessful- order place failed
 
-**3.2)6. Extended Use Case (Cancel Order)**
+**3.2)6. Expanded Use Case (Cancel Order)**
 
 **Use case Name:** Cancel Order
 
@@ -404,7 +404,7 @@ English.
 
    2.	Unsuccessful- order cancellation failed
 
-**3.2)7. Extended Use Case (Call Shop-Manager)**
+**3.2)7. Expanded Use Case (Call Shop-Manager)**
 
 **Use case Name: **Call Shop-Manager
 
@@ -430,7 +430,7 @@ English.
 
    2.	Unsuccessful-  failed to make call
 
-**3.2)8. Extended Use Case (Text Shop-Manager)**
+**3.2)8. Expanded Use Case (Text Shop-Manager)**
 
 **Use case Name:** Text Shop-Manager
 
@@ -458,7 +458,7 @@ English.
 
    2.   Unsuccessful-  failed to text
 
-**3.2)9. Extended Use Case (Budget Product Suggestion)**
+**3.2)9. Expanded Use Case (Budget Product Suggestion)**
 
 **Use case Name: **Budget Product Suggestion
 
@@ -488,7 +488,7 @@ English.
 
    2.	Unsuccessful- failed to show products
 
-**3.2)10. Extended Use Case (User’s total spent money per month)**
+**3.2)10. Expanded Use Case (User’s total spent money per month)**
 
 **Use case Name: **User’s total spent money per month
 
@@ -520,7 +520,7 @@ Actor: Customer(Primary Actor)
 
    2.   Unsuccessful- total amount calculation failed.
 
-**3.2)11. Extended Use Case (User Log Out from the System)**
+**3.2)11. Expanded Use Case (User Log Out from the System)**
 
 **Use case Name:** User Log Out from the System
 
