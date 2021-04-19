@@ -1,1 +1,1 @@
-![](https://github.com/tonmoy33/CSE327-Group10/blob/main/DBMS%20ER%20diagram%20(UML%20notation).png)
+![](https://github.com/tonmoy33/CSE327-Group10/blob/main/DBMS%20ER%20diagram%20(UML%20notation)%20(1).png)
